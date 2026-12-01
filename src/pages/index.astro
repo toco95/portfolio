@@ -254,7 +254,7 @@ function parseYouTube(url: string): { id: string; start: number } | null {
     <div class="about-intro">
       <img class="intro-portrait" src="/images/intro-portrait.webp" alt="Thomas working on his laptop" width="200" height="143" fetchpriority="high" decoding="async" />
       <div class="about-section">
-        <p class="about-text">Currently leading product and design at <a class="bio-link" href={links.work.hyperline} target="_blank" rel="noopener noreferrer"><img src="/images/icons/hyperline.svg" alt="" width="16" height="16" />Hyperline</a>, building cool side projects like <a class="bio-link" href={links.work.recccords} target="_blank" rel="noopener noreferrer"><img src="/images/icons/recccords.svg" alt="" width="16" height="16" />Recccords</a>.</p>
+        <p class="about-text">Product Designer at <a class="bio-link" href={links.work.mistral} target="_blank" rel="noopener noreferrer"><img src="/images/icons/mistral.svg" alt="" width="16" height="16" />Mistral AI</a>. Building cool side projects like <a class="bio-link" href={links.work.recccords} target="_blank" rel="noopener noreferrer"><img src="/images/icons/recccords.svg" alt="" width="16" height="16" />Recccords</a> and <a class="bio-link" href={links.work.inspppo} target="_blank" rel="noopener noreferrer"><img src="/images/icons/inspppo.svg" alt="" width="16" height="16" />Inspppo</a>.</p>
         <p class="about-text">I design products with a business mindset, working as an early stage operator at the intersection of product, brand, frontend and strategy.</p>
         <p class="about-text">I'm a multi-disciplinary creative, crafting brand identities, building products, designing websites, and capturing stories through photography.</p>
       </div>
@@ -266,7 +266,9 @@ function parseYouTube(url: string): { id: string; start: number } | null {
         <p class="experience-heading">Work</p>
       </div>
       <ul class="experience-list">
-      <WorkAccordion collapsible={false} title="Hyperline" href={links.work.hyperline} date="2022 - Now" icon="/images/icons/hyperline.svg" image="/images/projects/hyperline/main.webp"
+      <WorkAccordion collapsible={false} title="Mistral AI" href={links.work.mistral} date="2026 - Now" icon="/images/icons/mistral.svg" image=""
+            description="Product Designer at Mistral AI." />
+      <WorkAccordion collapsible={false} title="Hyperline" href={links.work.hyperline} date="2022 - 2026" icon="/images/icons/hyperline.svg" image="/images/projects/hyperline/main.webp"
             description="Hyperline is the modern billing & revenue management platform built for SaaS companies."
             links={[
               { href: '/design#hyperline', label: 'See the work' },
