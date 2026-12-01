@@ -12,8 +12,10 @@ export const links = {
     cal: 'https://cal.com/thomas-cochet/15min',
   },
   work: {
+    mistral: 'https://www.mistral.ai/',
     hyperline: 'https://www.hyperline.co/',
     recccords: 'https://www.recccords.com/',
+    inspppo: 'https://inspppo.com/',
     shine: 'https://shine.fr/',
   },
   paris: {
