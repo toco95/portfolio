@@ -5,7 +5,7 @@ import { links } from '../../data/links';
 interface Props { activePage?: 'about' | 'design' | 'photography'; }
 const { activePage = 'about' } = Astro.props;
 const pages = [{label:'About',href:'/',id:'about',icon:'home'}, {label:'Design',href:'/design',id:'design',icon:'design'}, {label:'Photography',href:'/photography',id:'photography',icon:'photography'}];
-const contacts = [{label:'Book a call',icon:'cal',href:links.scheduling.cal},{label:'GitHub',icon:'github',href:links.social.github},{label:'LinkedIn',icon:'linkedin',href:links.social.linkedin}] as const;
+const contacts = [{label:'GitHub',icon:'github',href:links.social.github},{label:'LinkedIn',icon:'linkedin',href:links.social.linkedin}] as const;
 ---
 <aside class="section-header">
   <div class="rail-top">
