@@ -8,9 +8,6 @@ export const links = {
     linkedin: 'https://linkedin.com/in/thomascochet',
     github: 'https://github.com/toco95',
   },
-  scheduling: {
-    cal: 'https://cal.com/thomas-cochet/15min',
-  },
   work: {
     mistral: 'https://www.mistral.ai/',
     hyperline: 'https://www.hyperline.co/',
